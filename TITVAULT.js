@@ -1,5 +1,14 @@
 const resources = [
   {
+    set: "A",
+    title: "Set A — Subjects",
+    type: "Notes",
+    sem: "Friend ke subjects",
+    desc: "Set A ka subject data aur resources yahan add kiye jayenge.",
+    link: "#"
+  },
+  {
+    set: "B",
     title: "Engineering Mathematics",
     type: "Notes",
     sem: "Semester 1",
@@ -7,43 +16,49 @@ const resources = [
     link: "#"
   },
   {
-    title: "Programming in C",
+    set: "B",
+    title: "Engineering Physics",
     type: "Notes",
     sem: "Semester 1",
-    desc: "Loops, arrays, pointers aur dry-run practice notes.",
+    desc: "Engineering Physics ke units, formulas aur exam notes.",
     link: "#"
   },
   {
-    title: "Previous Year Questions (PYQs)",
-    type: "PYQs",
-    sem: "All Semesters",
-    desc: "Exam pattern aur repeated questions samajhne ke liye past papers.",
+    set: "B",
+    title: "Mechanics",
+    type: "Notes",
+    sem: "Semester 1",
+    desc: "Engineering Mechanics ke concepts, numerical aur solved problems.",
     link: "#"
   },
   {
-    title: "Course Syllabus & Units",
-    type: "Syllabus",
-    sem: "1st Year",
-    desc: "Subject units aur lab topics ka quick reference.",
+    set: "B",
+    title: "Element of Civil & Mechanical Engineering",
+    type: "Notes",
+    sem: "Semester 1",
+    desc: "Civil aur Mechanical Engineering ke basic elements, topics aur notes.",
     link: "#"
   }
 ];
 
 let activeType = "ALL";
+let activeSet = "ALL";
 let searchQuery = "";
 
 const resourceGrid = document.getElementById("resourceGrid");
 const searchInput = document.getElementById("searchInput");
 const filterBtns = document.querySelectorAll(".filter-btn");
+const setBtns = document.querySelectorAll(".set-btn");
 const requestForm = document.getElementById("requestForm");
 const reqMsg = document.getElementById("reqMsg");
 
 function renderResources() {
   const filtered = resources.filter((item) => {
     const matchesType = activeType === "ALL" || item.type === activeType;
-    const text = `${item.title} ${item.type} ${item.sem} ${item.desc}`.toLowerCase();
+    const matchesSet = activeSet === "ALL" || item.set === activeSet;
+    const text = `${item.title} ${item.type} ${item.sem} ${item.desc} Set ${item.set}`.toLowerCase();
     const matchesSearch = text.includes(searchQuery.toLowerCase());
-    return matchesType && matchesSearch;
+    return matchesSet && matchesType && matchesSearch;
   });
 
   if (filtered.length === 0) {
@@ -54,7 +69,7 @@ function renderResources() {
   resourceGrid.innerHTML = filtered
     .map(
       (item) => `
-      <article class="res-card">
+      <article class="res-card set-${item.set.toLowerCase()}">
         <div>
           <span class="res-type">${item.type}</span>
           <h3>${item.title}</h3>
@@ -78,6 +93,15 @@ filterBtns.forEach((btn) => {
     filterBtns.forEach((b) => b.classList.remove("active"));
     btn.classList.add("active");
     activeType = btn.dataset.type;
+    renderResources();
+  });
+});
+
+setBtns.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    setBtns.forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    activeSet = btn.dataset.set;
     renderResources();
   });
 });
