@@ -25,7 +25,7 @@ const resources = [
   },
   {
     set: "B",
-    title: "Mechanics",
+    title: "Engineering Mechanics",
     type: "Notes",
     sem: "Semester 1",
     desc: "Engineering Mechanics ke concepts, numerical aur solved problems.",
