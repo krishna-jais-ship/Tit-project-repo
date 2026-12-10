@@ -42,23 +42,20 @@ const resources = [
 ];
 
 let activeType = "ALL";
-let activeSet = "ALL";
 let searchQuery = "";
 
 const resourceGrid = document.getElementById("resourceGrid");
 const searchInput = document.getElementById("searchInput");
 const filterBtns = document.querySelectorAll(".filter-btn");
-const setBtns = document.querySelectorAll(".set-btn");
 const requestForm = document.getElementById("requestForm");
 const reqMsg = document.getElementById("reqMsg");
 
 function renderResources() {
   const filtered = resources.filter((item) => {
     const matchesType = activeType === "ALL" || item.type === activeType;
-    const matchesSet = activeSet === "ALL" || item.set === activeSet;
     const text = `${item.title} ${item.type} ${item.sem} ${item.desc} Set ${item.set}`.toLowerCase();
     const matchesSearch = text.includes(searchQuery.toLowerCase());
-    return matchesSet && matchesType && matchesSearch;
+    return matchesType && matchesSearch;
   });
 
   if (filtered.length === 0) {
@@ -93,15 +90,6 @@ filterBtns.forEach((btn) => {
     filterBtns.forEach((b) => b.classList.remove("active"));
     btn.classList.add("active");
     activeType = btn.dataset.type;
-    renderResources();
-  });
-});
-
-setBtns.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    setBtns.forEach((b) => b.classList.remove("active"));
-    btn.classList.add("active");
-    activeSet = btn.dataset.set;
     renderResources();
   });
 });
