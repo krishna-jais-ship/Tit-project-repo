@@ -47,8 +47,6 @@ let searchQuery = new URLSearchParams(window.location.search).get("q") || "";
 const resourceGrid = document.getElementById("resourceGrid");
 const searchInput = document.getElementById("searchInput");
 const filterBtns = document.querySelectorAll(".filter-btn");
-const requestForm = document.getElementById("requestForm");
-const reqMsg = document.getElementById("reqMsg");
 
 searchInput.value = searchQuery;
 
@@ -94,21 +92,6 @@ filterBtns.forEach((btn) => {
     activeType = btn.dataset.type;
     renderResources();
   });
-});
-
-requestForm.addEventListener("submit", (e) => {
-  e.preventDefault();
-  const subject = document.getElementById("reqSubject").value.trim();
-  const type = document.getElementById("reqType").value;
-  const details = document.getElementById("reqDetails").value.trim();
-
-  const savedRequests = JSON.parse(localStorage.getItem("titVaultRequests")) || [];
-  savedRequests.push({ subject, type, details, date: new Date().toLocaleDateString() });
-  localStorage.setItem("titVaultRequests", JSON.stringify(savedRequests));
-
-  requestForm.reset();
-  reqMsg.textContent = "Request/link save ho gaya hai!";
-  setTimeout(() => (reqMsg.textContent = ""), 3000);
 });
 
 renderResources();

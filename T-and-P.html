@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Training &amp; Placement (T&amp;P) — TIT Vault</title>
+  <link rel="stylesheet" href="Set-A.css">
+  <link rel="stylesheet" href="T-and-P.css">
+  <link rel="stylesheet" href="site-header.css">
+</head>
+<body>
+  <script src="auth-gate.js?v=2"></script>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="index.html" aria-label="TIT Vault home">
+        <span class="site-brand__mark" aria-hidden="true">TV</span>
+        <span>TIT Vault</span>
+      </a>
+      <nav class="site-nav" id="primaryNavigation" aria-label="Main navigation">
+        <a class="site-nav__link" href="index.html">Home</a>
+        <a class="site-nav__link" href="Set-A.html">Set A</a>
+        <a class="site-nav__link" href="Set-B.html">Set B</a>
+        <a class="site-nav__link" href="T-and-P.html" aria-current="page">Training &amp; Placement (T&amp;P)</a>
+      </nav>
+      <div class="site-header__actions">
+        <button class="site-icon-button site-header__search-toggle" type="button"
+          aria-label="Open search" aria-expanded="false" aria-controls="siteSearchPanel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+        </button>
+        <a class="site-header__cta" href="index.html#study-paths">Explore Courses</a>
+        <button class="site-icon-button site-header__menu-toggle" type="button"
+          aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryNavigation">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+      <form class="site-search" id="siteSearchPanel" role="search" hidden>
+        <label class="site-header__visually-hidden" for="siteSearchInput">Search notes and resources</label>
+        <div class="site-search__row">
+          <input class="site-search__input" id="siteSearchInput" type="search" placeholder="Search notes and resources..." required>
+          <button class="site-search__submit" type="submit">Search</button>
+        </div>
+      </form>
+    </div>
+  </header>
+
+  <main class="container">
+    <header class="hero">
+      <span class="badge">Common to Set A &amp; Set B</span>
+      <h1>Training &amp; Placement (T&amp;P)</h1>
+      <p>Semester 1 ke T&amp;P subjects, Set A aur Set B dono ke liye same.</p>
+    </header>
+
+    <nav class="set-btns" aria-label="Browse subjects">
+      <a class="set-btn" href="index.html">All Sets</a>
+      <a class="set-btn" href="Set-A.html">Set A</a>
+      <a class="set-btn" href="Set-B.html">Set B</a>
+      <a class="set-btn active" href="T-and-P.html" aria-current="page">T&amp;P</a>
+    </nav>
+
+    <section class="grid" aria-label="Semester 1 Training and Placement subjects">
+      <article class="res-card">
+        <div>
+          <span class="res-type">T&amp;P Subject</span>
+          <h2>Business Communication</h2>
+          <div class="res-meta">Semester 1 · Common to Set A &amp; Set B</div>
+          <p>Business communication and professional communication skills.</p>
+        </div>
+      </article>
+
+      <article class="res-card">
+        <div>
+          <span class="res-type">T&amp;P Subject</span>
+          <h2>Foreign Language — Japanese</h2>
+          <div class="res-meta">Semester 1 · Common to Set A &amp; Set B</div>
+          <p>Introduction to Japanese language and communication.</p>
+        </div>
+      </article>
+
+      <article class="res-card">
+        <div>
+          <span class="res-type">T&amp;P Subject</span>
+          <h2>CACR — Critical Aptitude &amp; Critical Reasoning</h2>
+          <div class="res-meta">Semester 1 · Common to Set A &amp; Set B</div>
+          <p>Critical aptitude and reasoning practice.</p>
+        </div>
+      </article>
+
+      <article class="res-card">
+        <div>
+          <span class="res-type">T&amp;P Subject</span>
+          <h2>BCP — Basic Computer Programming</h2>
+          <div class="res-meta">Semester 1 · Common to Set A &amp; Set B</div>
+          <p>Fundamentals of computer programming.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p class="copyright">&copy; 2026 TIT Vault. All Rights Reserved.</p>
+    </div>
+  </footer>
+  <script src="site-header.js"></script>
+</body>
+</html>

@@ -13,19 +13,20 @@
 
   <header class="site-header">
     <div class="site-header__inner">
-      <a class="site-brand" href="TITVAULT.html" aria-label="TIT Vault home">
+      <a class="site-brand" href="index.html" aria-label="TIT Vault home">
         <span class="site-brand__mark" aria-hidden="true">TV</span>
         <span>TIT Vault</span>
       </a>
 
       <nav class="site-nav" id="primaryNavigation" aria-label="Main navigation">
-        <a class="site-nav__link" href="TITVAULT.html" aria-current="page">Home</a>
-        <a class="site-nav__link" href="TITVAULT.html#about">About Us</a>
-        <a class="site-nav__link" href="TITVAULT.html#services">Services</a>
+        <a class="site-nav__link" href="index.html" aria-current="page">Home</a>
+        <a class="site-nav__link" href="index.html#about">About Us</a>
+        <a class="site-nav__link" href="index.html#services">Services</a>
         <a class="site-nav__link" href="Set-A.html">Courses</a>
-        <a class="site-nav__link" href="TITVAULT.html#resourceGrid">Resources / Notes</a>
-        <a class="site-nav__link" href="TITVAULT.html#contact">Contact Us</a>
-        <a class="site-nav__link site-nav__mobile-request" href="TITVAULT.html#request-notes">Request Notes PDF</a>
+        <a class="site-nav__link" href="T-and-P.html">Training &amp; Placement (T&amp;P)</a>
+        <a class="site-nav__link" href="index.html#resourceGrid">Resources / Notes</a>
+        <a class="site-nav__link" href="index.html#contact">Contact Us</a>
+         <a class="site-nav__link site-nav__mobile-explore" href="index.html#study-paths">Explore Courses</a>
       </nav>
 
       <div class="site-header__actions">
@@ -34,7 +35,7 @@
           aria-label="Open search" aria-expanded="false" aria-controls="siteSearchPanel">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
         </button>
-        <a class="site-header__cta" href="TITVAULT.html#request-notes">Request Notes PDF</a>
+        <a class="site-header__cta" href="index.html#study-paths">Explore Courses</a>
         <button class="site-icon-button site-header__menu-toggle" type="button"
           aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryNavigation">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
@@ -74,9 +75,10 @@
         placeholder="Search subject, semester, ya topic (e.g., Maths, C, PYQs)..."
       />
       <nav class="set-btns" aria-label="Browse sets">
-        <a class="set-btn active" href="TITVAULT.html" aria-current="page">All Sets</a>
+        <a class="set-btn active" href="index.html" aria-current="page">All Sets</a>
         <a class="set-btn" href="Set-A.html">Set A</a>
         <a class="set-btn" href="Set-B.html">Set B</a>
+        <a class="set-btn" href="T-and-P.html">Training &amp; Placement (T&amp;P)</a>
       </nav>
       <div class="filter-btns">
         <button class="filter-btn active" data-type="ALL">All</button>
@@ -89,24 +91,35 @@
     <!-- Resources Cards -->
     <section class="grid" id="resourceGrid"></section>
 
-    <!-- Request / Share Resource Form -->
-    <section class="request-box" id="request-notes">
-      <h2>Request Notes or Share a Link</h2>
-      <p class="sub">Koi note ya PYQ missing ho to yahan request ya Google Drive/resource link note kar sakte ho.</p>
-
-      <form id="requestForm">
-        <div class="form-grid">
-          <input type="text" id="reqSubject" placeholder="Subject name (e.g., Engineering Maths)" required />
-          <select id="reqType">
-            <option value="Notes">Notes</option>
-            <option value="PYQs">PYQs</option>
-            <option value="Syllabus">Syllabus</option>
-          </select>
-        </div>
-        <textarea id="reqDetails" placeholder="Topic, semester, ya resource link likhein..." required></textarea>
-        <button type="submit" class="submit-btn">Save Request</button>
-        <div class="msg" id="reqMsg"></div>
-      </form>
+    <section class="study-paths" id="study-paths" aria-labelledby="studyPathsTitle">
+      <div class="study-paths__heading">
+        <span class="study-paths__eyebrow">FIND YOUR NEXT STEP</span>
+        <h2 id="studyPathsTitle">Explore your study paths</h2>
+        <p>Apne course subjects ya placement skills ek jagah se explore karein.</p>
+      </div>
+      <div class="study-paths__grid">
+        <a class="study-path-card study-path-card--a" href="Set-A.html">
+          <span class="study-path-card__tag">COURSE SET</span>
+          <span class="study-path-card__mark" aria-hidden="true">A</span>
+          <h3>Set A</h3>
+          <p>Set A ke Semester 1 subjects aur available study notes dekhein.</p>
+          <span class="study-path-card__link">Explore Set A <span aria-hidden="true">&rarr;</span></span>
+        </a>
+        <a class="study-path-card study-path-card--b" href="Set-B.html">
+          <span class="study-path-card__tag">COURSE SET</span>
+          <span class="study-path-card__mark" aria-hidden="true">B</span>
+          <h3>Set B</h3>
+          <p>Set B ke Semester 1 subjects aur available study notes dekhein.</p>
+          <span class="study-path-card__link">Explore Set B <span aria-hidden="true">&rarr;</span></span>
+        </a>
+        <a class="study-path-card study-path-card--tp" href="T-and-P.html">
+          <span class="study-path-card__tag">COMMON TO BOTH SETS</span>
+          <span class="study-path-card__mark" aria-hidden="true">T&amp;P</span>
+          <h3>Training &amp; Placement</h3>
+          <p>Set A aur Set B dono ke liye common T&amp;P subjects dekhein.</p>
+          <span class="study-path-card__link">Explore T&amp;P <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </div>
     </section>
   </div>
 
@@ -141,7 +154,7 @@
 
       <section class="footer-policies" aria-label="Privacy policy and terms">
         <h2>Privacy Policy</h2>
-        <p>Requests submitted on this page are saved in this browser's local storage and are not sent to a server.</p>
+        <p>Study requests and shared links are not collected on this page.</p>
         <h2>Terms &amp; Conditions</h2>
         <p>Resources are provided for study purposes. Please verify their accuracy and use shared links responsibly.</p>
       </section>
