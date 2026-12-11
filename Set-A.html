@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Set A — TIT Vault</title>
   <link rel="stylesheet" href="Set-A.css">
 </head>
+
 <body>
   <main class="container">
     <header class="hero">
@@ -18,19 +20,104 @@
       <a class="set-btn" href="TITVAULT.html">All Sets</a>
       <a class="set-btn active" href="Set-A.html" aria-current="page">Set A</a>
       <a class="set-btn" href="Set-B.html">Set B</a>
+      <a class="set-btn" href="Set-A-Resources.html">View PDFs</a>
     </nav>
 
     <section class="grid" aria-label="Set A resources">
-      <article class="res-card set-a">
+      <article class="res-card set-a" data-subject="bt-104">
         <div>
           <span class="res-type">Notes</span>
-          <h2>Set A — Subjects</h2>
-          <div class="res-meta">Friend ke subjects</div>
-          <p>Set A ka subject data aur resources yahan add kiye jayenge.</p>
+          <h2>Basic Electrical & Electronics Engineering (BT-104)
+          </h2>
+          <div class="res-meta">Semester 1</div>
+          <p>Basic Electronics ke concepts, circuits aur exam notes.</p>
         </div>
-        <p class="resource-unavailable">Resource link will be added soon.</p>
+        <a class="resource-link" href="Set-A-Resources.html#bt-104">Open notes</a>
+      </article>
+
+
+      <article class="res-card set-a" data-subject="chemistry">
+        <div>
+          <span class="res-type">Notes</span>
+          <h2>Chemistry</h2>
+          <div class="res-meta">Semester 1</div>
+          <p>Engineering Chemistry ke important units, reactions aur exam notes.</p>
+        </div>
+        <a class="resource-link" href="Set-A-Resources.html#chemistry">Open notes</a>
+      </article>
+
+      <article class="res-card set-a" data-subject="engineering-mathematics">
+        <div>
+          <span class="res-type">Notes</span>
+          <h2>Engineering Mathematics</h2>
+          <div class="res-meta">Semester 1</div>
+          <p>Engineering Mathematics ke formulas, important topics aur solved examples.</p>
+        </div>
+        <a class="resource-link" href="Set-A-Resources.html#engineering-mathematics">Open notes</a>
       </article>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-grid">
+        <section class="footer-section">
+          <h2>About Us</h2>
+          <p>TIT Vault is a student-built hub for notes, PYQs, syllabus pointers, and study resources and hub.</p>
+        </section>
+
+        <section class="footer-section">
+          <h2>Contact Us</h2>
+          <p><a href="mailto:officialrohitsha@gmail.com">soon coming</a></p>
+          <p><a href="tel:+917224886930">+91 123456789</a></p>
+        </section>
+
+        <section class="footer-section">
+          <h2>Social Links</h2>
+          <ul class="social-links">
+            <li><a href="https://www.instagram.com/tittechnocratsgroup/?hl=en" target="_blank"
+                rel="noopener noreferrer">Instagram</a></li>
+            <li><span>LinkedIn — link coming soon</span></li>
+            <li><span>GitHub — link coming soon</span></li>
+          </ul>
+        </section>
+
+        <section class="footer-section">
+          <h2>Developer Credit</h2>
+          <p>Designed &amp; Developed by Rohit &amp; Krishna</p>
+        </section>
+      </div>
+
+      <section class="footer-policies" aria-label="Privacy policy and terms">
+        <h2>Privacy Policy</h2>
+        <p>Requests submitted on this page are saved in this browser's local storage and are not sent to a server.</p>
+        <h2>Terms &amp; Conditions</h2>
+        <p>Resources are provided for study purposes. Please verify their accuracy and use shared links responsibly.</p>
+      </section>
+
+      <p class="copyright">&copy; 2026 TIT Vault. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll(".res-card[data-subject]").forEach(function (card) {
+      card.setAttribute("tabindex", "0");
+      card.setAttribute("role", "link");
+
+      card.addEventListener("click", function (event) {
+        if (!event.target.closest(".resource-link")) {
+          window.location.href = "Set-A-Resources.html?subject=" + card.dataset.subject;
+        }
+      });
+
+      card.addEventListener("keydown", function (event) {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          window.location.href = "Set-A-Resources.html?subject=" + card.dataset.subject;
+        }
+      });
+    });
+  </script>
 </body>
+
 </html>
