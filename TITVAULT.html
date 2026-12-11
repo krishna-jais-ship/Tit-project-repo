@@ -6,8 +6,47 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title> TIT Vault — Notes, PYQs & Study Hub </title>
   <link rel="stylesheet" href="TITVAULT.css">
+  <link rel="stylesheet" href="site-header.css">
 </head>
 <body>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="TITVAULT.html" aria-label="TIT Vault home">
+        <span class="site-brand__mark" aria-hidden="true">TV</span>
+        <span>TIT Vault</span>
+      </a>
+
+      <nav class="site-nav" id="primaryNavigation" aria-label="Main navigation">
+        <a class="site-nav__link" href="TITVAULT.html" aria-current="page">Home</a>
+        <a class="site-nav__link" href="TITVAULT.html#about">About Us</a>
+        <a class="site-nav__link" href="TITVAULT.html#services">Services</a>
+        <a class="site-nav__link" href="Set-A.html">Courses</a>
+        <a class="site-nav__link" href="TITVAULT.html#resourceGrid">Resources / Notes</a>
+        <a class="site-nav__link" href="TITVAULT.html#contact">Contact Us</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <button class="site-icon-button site-header__search-toggle" type="button"
+          aria-label="Open search" aria-expanded="false" aria-controls="siteSearchPanel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+        </button>
+        <a class="site-header__cta" href="TITVAULT.html#request-notes">Request Notes PDF</a>
+        <button class="site-icon-button site-header__menu-toggle" type="button"
+          aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryNavigation">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+
+      <form class="site-search" id="siteSearchPanel" role="search" hidden>
+        <label class="site-header__visually-hidden" for="siteSearchInput">Search notes and resources</label>
+        <div class="site-search__row">
+          <input class="site-search__input" id="siteSearchInput" type="search" placeholder="Search notes and resources..." required>
+          <button class="site-search__submit" type="submit">Search</button>
+        </div>
+      </form>
+    </div>
+  </header>
 
   <div class="container">
     <header class="hero">
@@ -19,7 +58,7 @@
     </header>
 
     <!-- Search & Category Filter -->
-    <section class="controls">
+    <section class="controls" id="services">
       <input
         type="text"
         id="searchInput"
@@ -43,7 +82,7 @@
     <section class="grid" id="resourceGrid"></section>
 
     <!-- Request / Share Resource Form -->
-    <section class="request-box">
+    <section class="request-box" id="request-notes">
       <h2>Request Notes or Share a Link</h2>
       <p class="sub">Koi note ya PYQ missing ho to yahan request ya Google Drive/resource link note kar sakte ho.</p>
 
@@ -66,12 +105,12 @@
   <footer class="site-footer">
     <div class="footer-content">
       <div class="footer-grid">
-        <section class="footer-section">
+        <section class="footer-section" id="about">
           <h2>About Us</h2>
           <p>TIT Vault is a student-built hub for notes, PYQs, syllabus pointers, and study resources and hub.</p>
         </section>
 
-        <section class="footer-section">
+        <section class="footer-section" id="contact">
           <h2>Contact Us</h2>
           <p><a href="mailto:officialrohitsha@gmail.com">soon coming </a></p>
           <p><a href="tel:+917224886930">+91 123456789</a></p>
@@ -104,5 +143,6 @@
   </footer>
 
   <script src="TITVAULT.js"></script>
+  <script src="site-header.js"></script>
 </body>
 </html>

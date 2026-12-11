@@ -6,9 +6,48 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Set A PDFs — TIT Vault</title>
   <link rel="stylesheet" href="Set-A.css">
+  <link rel="stylesheet" href="site-header.css">
 </head>
 
 <body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="TITVAULT.html" aria-label="TIT Vault home">
+        <span class="site-brand__mark" aria-hidden="true">TV</span>
+        <span>TIT Vault</span>
+      </a>
+
+      <nav class="site-nav" id="primaryNavigation" aria-label="Main navigation">
+        <a class="site-nav__link" href="TITVAULT.html">Home</a>
+        <a class="site-nav__link" href="TITVAULT.html#about">About Us</a>
+        <a class="site-nav__link" href="TITVAULT.html#services">Services</a>
+        <a class="site-nav__link" href="Set-A.html">Courses</a>
+        <a class="site-nav__link" href="Set-A-Resources.html" aria-current="page">Resources / Notes</a>
+        <a class="site-nav__link" href="TITVAULT.html#contact">Contact Us</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <button class="site-icon-button site-header__search-toggle" type="button"
+          aria-label="Open search" aria-expanded="false" aria-controls="siteSearchPanel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+        </button>
+        <a class="site-header__cta" href="TITVAULT.html#request-notes">Request Notes PDF</a>
+        <button class="site-icon-button site-header__menu-toggle" type="button"
+          aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryNavigation">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+
+      <form class="site-search" id="siteSearchPanel" role="search" hidden>
+        <label class="site-header__visually-hidden" for="siteSearchInput">Search notes and resources</label>
+        <div class="site-search__row">
+          <input class="site-search__input" id="siteSearchInput" type="search" placeholder="Search notes and resources..." required>
+          <button class="site-search__submit" type="submit">Search</button>
+        </div>
+      </form>
+    </div>
+  </header>
+
   <main class="container">
     <header class="hero">
       <span class="badge">Here u we go </span>
@@ -22,11 +61,11 @@
 
     <section class="pdf-manager" aria-label="Set A PDF resources">
       <article class="pdf-list-section" id="bt-104">
-        <h2>Basic Electrical &amp; Electronics Engineering (BT-104)</h2>
+        <h2>Unit 1 &amp its notes; </h2>
         <div class="pdf-list">
-          <p class="pdf-empty">No PDF added yet.</p>
-          <!-- PDF add karne ke liye upar ki line ko is tarah replace karein:
-          <a class="pdf-open" href="pdfs/bt-104/unit-1.pdf" target="_blank" rel="noopener noreferrer">Unit 1 Notes</a> -->
+          <a class="pdf-open" href="pdfs/bt-104/BEEE U1 NOTES.pdf" target="_blank" rel="noopener noreferrer">Unit 1 Notes</a> 
+        
+          
         </div>
       </article>
 
@@ -56,6 +95,7 @@
     </div>
   </footer>
 
+  <script src="site-header.js"></script>
 </body>
 
 </html>

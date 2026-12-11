@@ -6,9 +6,48 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Set A — TIT Vault</title>
   <link rel="stylesheet" href="Set-A.css">
+  <link rel="stylesheet" href="site-header.css">
 </head>
 
 <body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="TITVAULT.html" aria-label="TIT Vault home">
+        <span class="site-brand__mark" aria-hidden="true">TV</span>
+        <span>TIT Vault</span>
+      </a>
+
+      <nav class="site-nav" id="primaryNavigation" aria-label="Main navigation">
+        <a class="site-nav__link" href="TITVAULT.html">Home</a>
+        <a class="site-nav__link" href="TITVAULT.html#about">About Us</a>
+        <a class="site-nav__link" href="TITVAULT.html#services">Services</a>
+        <a class="site-nav__link" href="Set-A.html" aria-current="page">Courses</a>
+        <a class="site-nav__link" href="TITVAULT.html#resourceGrid">Resources / Notes</a>
+        <a class="site-nav__link" href="TITVAULT.html#contact">Contact Us</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <button class="site-icon-button site-header__search-toggle" type="button"
+          aria-label="Open search" aria-expanded="false" aria-controls="siteSearchPanel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+        </button>
+        <a class="site-header__cta" href="TITVAULT.html#request-notes">Request Notes PDF</a>
+        <button class="site-icon-button site-header__menu-toggle" type="button"
+          aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryNavigation">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+
+      <form class="site-search" id="siteSearchPanel" role="search" hidden>
+        <label class="site-header__visually-hidden" for="siteSearchInput">Search notes and resources</label>
+        <div class="site-search__row">
+          <input class="site-search__input" id="siteSearchInput" type="search" placeholder="Search notes and resources..." required>
+          <button class="site-search__submit" type="submit">Search</button>
+        </div>
+      </form>
+    </div>
+  </header>
+
   <main class="container">
     <header class="hero">
       <span class="badge">TIT Student Study Hub</span>
@@ -118,6 +157,7 @@
       });
     });
   </script>
+  <script src="site-header.js"></script>
 </body>
 
 </html>

@@ -5,8 +5,47 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Set B — TIT Vault</title>
   <link rel="stylesheet" href="Set-B.css">
+  <link rel="stylesheet" href="site-header.css">
 </head>
 <body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="TITVAULT.html" aria-label="TIT Vault home">
+        <span class="site-brand__mark" aria-hidden="true">TV</span>
+        <span>TIT Vault</span>
+      </a>
+
+      <nav class="site-nav" id="primaryNavigation" aria-label="Main navigation">
+        <a class="site-nav__link" href="TITVAULT.html">Home</a>
+        <a class="site-nav__link" href="TITVAULT.html#about">About Us</a>
+        <a class="site-nav__link" href="TITVAULT.html#services">Services</a>
+        <a class="site-nav__link" href="Set-B.html" aria-current="page">Courses</a>
+        <a class="site-nav__link" href="Set-B-Resources.html" aria-label="Set B resources and notes">Resources / Notes</a>
+        <a class="site-nav__link" href="TITVAULT.html#contact">Contact Us</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <button class="site-icon-button site-header__search-toggle" type="button"
+          aria-label="Open search" aria-expanded="false" aria-controls="siteSearchPanel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+        </button>
+        <a class="site-header__cta" href="TITVAULT.html#request-notes">Request Notes PDF</a>
+        <button class="site-icon-button site-header__menu-toggle" type="button"
+          aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryNavigation">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+
+      <form class="site-search" id="siteSearchPanel" role="search" hidden>
+        <label class="site-header__visually-hidden" for="siteSearchInput">Search notes and resources</label>
+        <div class="site-search__row">
+          <input class="site-search__input" id="siteSearchInput" type="search" placeholder="Search notes and resources..." required>
+          <button class="site-search__submit" type="submit">Search</button>
+        </div>
+      </form>
+    </div>
+  </header>
+
   <main class="container">
     <header class="hero">
       <span class="badge">TIT Student Study Hub</span>
@@ -18,47 +57,48 @@
       <a class="set-btn" href="TITVAULT.html">All Sets</a>
       <a class="set-btn" href="Set-A.html">Set A</a>
       <a class="set-btn active" href="Set-B.html" aria-current="page">Set B</a>
+      <a class="set-btn" href="Set-B-Resources.html">View PDFs</a>
     </nav>
 
     <section class="grid" aria-label="Set B resources">
-      <article class="res-card set-b">
+      <article class="res-card set-b" data-subject="engineering-mathematics">
         <div>
           <span class="res-type">Notes</span>
           <h2>Engineering Mathematics</h2>
           <div class="res-meta">Semester 1</div>
           <p>Differential equations, matrices aur important solved examples ke notes.</p>
         </div>
-        <p class="resource-unavailable">Resource link will be added soon.</p>
+        <a class="resource-link" href="Set-B-Resources.html#engineering-mathematics">Open notes</a>
       </article>
 
-      <article class="res-card set-b">
+      <article class="res-card set-b" data-subject="engineering-physics">
         <div>
           <span class="res-type">Notes</span>
           <h2>Engineering Physics</h2>
           <div class="res-meta">Semester 1</div>
           <p>Engineering Physics ke units, formulas aur exam notes.</p>
         </div>
-        <p class="resource-unavailable">Resource link will be added soon.</p>
+        <a class="resource-link" href="Set-B-Resources.html#engineering-physics">Open notes</a>
       </article>
 
-      <article class="res-card set-b">
+      <article class="res-card set-b" data-subject="mechanics">
         <div>
           <span class="res-type">Notes</span>
           <h2>Mechanics</h2>
           <div class="res-meta">Semester 1</div>
           <p>Engineering Mechanics ke concepts, numerical aur solved problems.</p>
         </div>
-        <p class="resource-unavailable">Resource link will be added soon.</p>
+        <a class="resource-link" href="Set-B-Resources.html#mechanics">Open notes</a>
       </article>
 
-      <article class="res-card set-b">
+      <article class="res-card set-b" data-subject="civil-mechanical-engineering">
         <div>
           <span class="res-type">Notes</span>
           <h2>Element of Civil &amp; Mechanical Engineering</h2>
           <div class="res-meta">Semester 1</div>
           <p>Civil aur Mechanical Engineering ke basic elements, topics aur notes.</p>
         </div>
-        <p class="resource-unavailable">Resource link will be added soon.</p>
+        <a class="resource-link" href="Set-B-Resources.html#civil-mechanical-engineering">Open notes</a>
       </article>
     </section>
     
@@ -103,5 +143,25 @@
       <p class="copyright">&copy; 2026 TIT Vault. All Rights Reserved.</p>
     </div>
   </footer>
+  <script>
+    document.querySelectorAll(".res-card[data-subject]").forEach(function (card) {
+      card.setAttribute("tabindex", "0");
+      card.setAttribute("role", "link");
+
+      card.addEventListener("click", function (event) {
+        if (!event.target.closest(".resource-link")) {
+          window.location.href = "Set-B-Resources.html#" + card.dataset.subject;
+        }
+      });
+
+      card.addEventListener("keydown", function (event) {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          window.location.href = "Set-B-Resources.html#" + card.dataset.subject;
+        }
+      });
+    });
+  </script>
+  <script src="site-header.js"></script>
 </body>
 </html>

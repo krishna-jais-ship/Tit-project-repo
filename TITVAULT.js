@@ -42,13 +42,15 @@ const resources = [
 ];
 
 let activeType = "ALL";
-let searchQuery = "";
+let searchQuery = new URLSearchParams(window.location.search).get("q") || "";
 
 const resourceGrid = document.getElementById("resourceGrid");
 const searchInput = document.getElementById("searchInput");
 const filterBtns = document.querySelectorAll(".filter-btn");
 const requestForm = document.getElementById("requestForm");
 const reqMsg = document.getElementById("reqMsg");
+
+searchInput.value = searchQuery;
 
 function renderResources() {
   const filtered = resources.filter((item) => {
