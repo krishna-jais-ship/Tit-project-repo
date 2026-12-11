@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | TIT Vault</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <main class="auth-page">
+    <section class="auth-card" aria-labelledby="authTitle">
+      <a class="auth-brand" href="index.html">
+        <span>TV</span>
+        TIT Vault
+      </a>
+
+      <h1 id="authTitle">Login / Sign up</h1>
+      <p>Naam aur mobile number daal kar TIT Vault kholein.</p>
+
+      <form id="guestLoginForm" class="auth-step">
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" minlength="2" maxlength="60" placeholder="Enter your name" required>
+        </div>
+        <div class="field">
+          <label for="phone">Mobile number</label>
+          <div class="phone-row">
+            <span class="phone-code">+91</span>
+            <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" pattern="[0-9]{10}" maxlength="10" placeholder="9876543210" required>
+          </div>
+        </div>
+        <button class="auth-button" type="submit">Continue to TIT Vault</button>
+      </form>
+
+      <div id="authMessage" class="auth-message" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="login.js?v=2"></script>
+</body>
+</html>

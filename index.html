@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="site-header.css">
 </head>
 <body>
+  <script src="auth-gate.js?v=2"></script>
 
   <header class="site-header">
     <div class="site-header__inner">
@@ -24,9 +25,11 @@
         <a class="site-nav__link" href="Set-A.html">Courses</a>
         <a class="site-nav__link" href="TITVAULT.html#resourceGrid">Resources / Notes</a>
         <a class="site-nav__link" href="TITVAULT.html#contact">Contact Us</a>
+        <a class="site-nav__link site-nav__mobile-request" href="TITVAULT.html#request-notes">Request Notes PDF</a>
       </nav>
 
       <div class="site-header__actions">
+        <a class="site-header__cta" id="authLink" href="login.html" style="background:#18181b;border-color:#18181b;">Login</a>
         <button class="site-icon-button site-header__search-toggle" type="button"
           aria-label="Open search" aria-expanded="false" aria-controls="siteSearchPanel">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
@@ -51,6 +54,11 @@
   <div class="container">
     <header class="hero">
       <span class="badge">TIT Student Study Hub</span>
+      <section class="welcome-card" id="userWelcome" aria-live="polite" hidden>
+        <span class="welcome-card__eyebrow">YOUR STUDY SPACE</span>
+        <h2>Namaste, <span id="userWelcomeName"></span>!</h2>
+        <p>Welcome to TIT Vault. Aaj kuch naya seekhte hain!</p>
+      </section>
       <h1>TIT Vault</h1>
       <p>
         Notes, Previous Year Questions (PYQs), syllabus pointers, and exam preparation resources hub, clean and easy to use.
@@ -144,5 +152,20 @@
 
   <script src="TITVAULT.js"></script>
   <script src="site-header.js"></script>
+  <script>
+    const savedUser = JSON.parse(localStorage.getItem("titVaultUser") || "null");
+    if (savedUser && savedUser.name && savedUser.phone) {
+      document.getElementById("userWelcomeName").textContent = savedUser.name;
+      document.getElementById("userWelcome").hidden = false;
+      const authLink = document.getElementById("authLink");
+      authLink.textContent = "Logout";
+      authLink.href = "#";
+      authLink.addEventListener("click", (event) => {
+        event.preventDefault();
+        localStorage.removeItem("titVaultUser");
+        window.location.reload();
+      });
+    }
+  </script>
 </body>
 </html>
