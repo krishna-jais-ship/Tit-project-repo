@@ -48,10 +48,10 @@
 
 .site-brand__logo {
   display: block;
-  width: 108px;
-  height: 72px;
+  width: 74px;
+  height: 74px;
   object-fit: contain;
-  object-position: left center;
+  object-position: center;
 }
 
 .site-nav {
@@ -283,7 +283,7 @@
   }
 
   .site-brand__logo {
-    width: 90px;
+    width: 60px;
     height: 60px;
   }
 
@@ -313,7 +313,7 @@
   }
 
   .site-brand__logo {
-    width: 78px;
+    width: 52px;
     height: 52px;
   }
 
