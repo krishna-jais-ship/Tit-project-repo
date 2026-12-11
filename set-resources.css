@@ -1,0 +1,162 @@
+.pdf-manager {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  margin: 8px 0 48px;
+}
+
+.pdf-list-section {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(20px, 4vw, 30px);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #ffffff, var(--card));
+  box-shadow: 0 12px 30px rgba(24, 39, 70, 0.07);
+  scroll-margin-top: 100px;
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.pdf-list-section:target {
+  border-color: var(--accent);
+  box-shadow: 0 14px 34px rgba(24, 39, 70, 0.12);
+}
+
+.pdf-list-section h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 18px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  font-size: clamp(19px, 2.5vw, 24px);
+  line-height: 1.35;
+}
+
+.pdf-list-section h2::before {
+  display: inline-grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  border-radius: 11px;
+  background: var(--accent);
+  color: #ffffff;
+  content: "PDF";
+  font-size: 10px;
+  letter-spacing: 0.04em;
+}
+
+.pdf-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 12px;
+}
+
+.pdf-open {
+  display: flex;
+  min-width: 0;
+  min-height: 68px;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 15px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #ffffff;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+  transition: border-color 160ms ease, background 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+}
+
+.pdf-open::before {
+  display: inline-grid;
+  width: 34px;
+  height: 38px;
+  flex: 0 0 34px;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #f8fafc;
+  color: var(--accent-dark);
+  content: "PDF";
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.pdf-open::after {
+  margin-left: auto;
+  padding-left: 8px;
+  color: var(--accent);
+  content: "Open";
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.pdf-open:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  background: #ffffff;
+  box-shadow: 0 8px 18px rgba(24, 39, 70, 0.08);
+}
+
+.pdf-open:focus-visible {
+  outline: 3px solid rgba(49, 86, 184, 0.25);
+  outline: 3px solid color-mix(in srgb, var(--accent) 25%, transparent);
+  outline-offset: 3px;
+}
+
+.pdf-empty {
+  grid-column: 1 / -1;
+  padding: 15px 16px;
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  background: rgba(248, 250, 252, 0.8);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .pdf-manager {
+    gap: 14px;
+  }
+
+  .pdf-list-section {
+    padding: 18px;
+    border-radius: 15px;
+  }
+
+  .pdf-list-section h2 {
+    gap: 10px;
+    margin-bottom: 14px;
+    padding-bottom: 12px;
+  }
+
+  .pdf-list-section h2::before {
+    width: 34px;
+    height: 34px;
+    flex-basis: 34px;
+  }
+
+  .pdf-list {
+    grid-template-columns: 1fr;
+  }
+
+  .pdf-open {
+    min-height: 62px;
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pdf-list-section,
+  .pdf-open {
+    transition-duration: 0.01ms !important;
+  }
+}
