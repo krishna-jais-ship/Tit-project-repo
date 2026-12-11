@@ -43,14 +43,11 @@ body {
   text-decoration: none;
 }
 
-.auth-brand span {
-  display: grid;
-  width: 38px;
-  height: 38px;
-  place-items: center;
-  border-radius: 12px;
-  background: linear-gradient(135deg, #18181b, var(--primary));
-  color: #fff;
+.auth-brand img {
+  display: block;
+  width: 120px;
+  height: 80px;
+  object-fit: contain;
 }
 
 .auth-card h1 {

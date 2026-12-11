@@ -43,24 +43,15 @@
   display: inline-flex;
   flex: 0 0 auto;
   align-items: center;
-  gap: 10px;
-  color: #18181b;
-  font-size: 19px;
-  font-weight: 800;
-  letter-spacing: -0.5px;
   text-decoration: none;
 }
 
-.site-brand__mark {
-  display: grid;
-  width: 38px;
-  height: 38px;
-  place-items: center;
-  border-radius: 12px;
-  background: linear-gradient(135deg, #18181b, #b91c1c);
-  color: #ffffff;
-  font-size: 13px;
-  letter-spacing: -0.4px;
+.site-brand__logo {
+  display: block;
+  width: 108px;
+  height: 72px;
+  object-fit: contain;
+  object-position: left center;
 }
 
 .site-nav {
@@ -288,13 +279,12 @@
   }
 
   .site-brand {
-    gap: 8px;
-    font-size: 17px;
+    flex-shrink: 0;
   }
 
-  .site-brand__mark {
-    width: 35px;
-    height: 35px;
+  .site-brand__logo {
+    width: 90px;
+    height: 60px;
   }
 
   .site-header__actions {
@@ -319,13 +309,12 @@
   }
 
   .site-brand {
-    gap: 6px;
-    font-size: 16px;
+    flex-shrink: 0;
   }
 
-  .site-brand__mark {
-    width: 32px;
-    height: 32px;
+  .site-brand__logo {
+    width: 78px;
+    height: 52px;
   }
 
   .site-header__actions {
