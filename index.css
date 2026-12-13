@@ -1010,6 +1010,189 @@ input, select, textarea {
   }
 }
 
+@media (max-width: 480px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .container {
+    width: 100%;
+    padding: 12px 10px 36px;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    min-height: 0;
+    padding: 22px 16px 16px;
+    border-radius: 16px;
+  }
+
+  .hero::before {
+    width: 300px;
+    height: 300px;
+    right: -150px;
+  }
+
+  .badge {
+    max-width: 100%;
+    margin-bottom: 12px;
+    font-size: 10px;
+    text-align: center;
+  }
+
+  .hero h1 {
+    margin-bottom: 8px;
+    font-size: clamp(30px, 10vw, 38px);
+    line-height: 1.08;
+  }
+
+  .hero p {
+    max-width: 100%;
+    font-size: 14px;
+  }
+
+  .hero__link {
+    width: 100%;
+    justify-content: space-between;
+    margin-top: 18px;
+  }
+
+  .welcome-card {
+    width: 100%;
+    margin-bottom: 16px;
+  }
+
+  .welcome-card h2 {
+    font-size: 22px;
+  }
+
+  .hero-scene {
+    height: 210px;
+    margin: 2px -2px -6px;
+  }
+
+  .hero-orbit {
+    width: 210px;
+    height: 118px;
+  }
+
+  .hero-core {
+    width: 148px;
+    height: 168px;
+  }
+
+  .hero-core__icon {
+    width: 52px;
+    height: 52px;
+    margin-bottom: 10px;
+  }
+
+  .hero-float-card {
+    min-width: 128px;
+    padding: 9px 10px;
+  }
+
+  .hero-float-card__icon {
+    width: 31px;
+    height: 31px;
+  }
+
+  .hero-float-card--notes {
+    top: 9%;
+    left: 0;
+  }
+
+  .hero-float-card--pyq {
+    right: 0;
+    bottom: 8%;
+  }
+
+  .hero-float-card--tp {
+    display: none;
+  }
+
+  .controls {
+    margin-bottom: 16px;
+  }
+
+  .course-hierarchy {
+    border-radius: 16px;
+  }
+
+  .course-hierarchy__header {
+    padding: 18px 16px;
+  }
+
+  .course-hierarchy__eyebrow {
+    font-size: 10px;
+  }
+
+  .course-hierarchy__college {
+    font-size: 19px;
+  }
+
+  .course-hierarchy__content {
+    padding: 16px;
+  }
+
+  .course-hierarchy__year summary {
+    min-height: 44px;
+  }
+
+  .course-hierarchy__sets {
+    grid-template-columns: 1fr;
+    margin: 12px 0 0;
+  }
+
+  .course-hierarchy__set,
+  .course-hierarchy__tp {
+    min-height: 52px;
+  }
+
+  .site-footer {
+    padding: 26px 14px 18px;
+  }
+
+  .footer-grid {
+    gap: 20px;
+  }
+
+  .footer-section p,
+  .footer-section li,
+  .footer-policies p {
+    overflow-wrap: anywhere;
+  }
+
+  .footer-policies {
+    margin-top: 22px;
+  }
+}
+
+@media (max-width: 360px) {
+  .container {
+    padding-inline: 8px;
+  }
+
+  .hero {
+    padding-inline: 14px;
+  }
+
+  .hero-float-card {
+    min-width: 118px;
+  }
+
+  .hero-float-card small {
+    display: none;
+  }
+
+  .hero-core {
+    width: 140px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
