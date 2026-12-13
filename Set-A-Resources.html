@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" href="assets/favicon.png">
-  <title>Set A PDFs — TIT Vault</title>
+  <title>Set A PDFs — NEX Vault </title>
   <link rel="stylesheet" href="Set-A.css">
   <link rel="stylesheet" href="site-header.css">
   <link rel="stylesheet" href="set-resources.css">
@@ -15,8 +15,8 @@
   <script src="auth-gate.js?v=2"></script>
   <header class="site-header">
     <div class="site-header__inner">
-      <a class="site-brand" href="index.html" aria-label="TIT Vault home">
-        <img class="site-brand__logo" src="assets/logo-tit-vault.png" alt="TIT Vault">
+      <a class="site-brand" href="index.html" aria-label="NEX Vault Vault home">
+        <img class="site-brand__logo" src="assets/logo-tit-vault.png" alt="NEX Vault Vault">
       </a>
 
       <nav class="site-nav" id="primaryNavigation" aria-label="Main navigation">
@@ -63,25 +63,60 @@
 
     <section class="pdf-manager" aria-label="Set A PDF resources">
       <article class="pdf-list-section" id="bt-104">
-        <h2>Basic Electrical &amp; Electronics Engineering — Unit 1</h2>
+        <h2>Basic Electrical &amp; Electronics Engineering</h2>
         <div class="pdf-list">
-          <a class="pdf-open" href="pdfs/bt-104/BEEE U1 NOTES.pdf" target="_blank" rel="noopener noreferrer">Unit 1 Notes</a> 
-        
-          
+          <a class="pdf-open" href="pdfs/bt-104/BEEE U1 NOTES.pdf" target="_blank" rel="noopener noreferrer">Unit 1 Notes</a>
+          <a class="pdf-open" href="pdfs/bt-104/Unit 2 complete notes.pdf" target="_blank" rel="noopener noreferrer">Unit 2 Notes</a>
         </div>
       </article>
-   
 
-     
+      <article class="pdf-list-section" id="chemistry">
+        <h2>Chemistry</h2>
+        <div class="pdf-list">
+          <p class="pdf-empty">Is subject ke PDFs abhi available nahi hain.</p>
+        </div>
+      </article>
+
+      <article class="pdf-list-section" id="engineering-mathematics">
+        <h2>Engineering Mathematics</h2>
+        <div class="pdf-list">
+          <p class="pdf-empty">Is subject ke PDFs abhi available nahi hain.</p>
+        </div>
+      </article>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="footer-content">
-      <p class="copyright">&copy; 2026 TIT Vault. All Rights Reserved.</p>
+      <p class="copyright">&copy; 2026 NEX Vault Vault. All Rights Reserved.</p>
     </div>
   </footer>
 
+  <script>
+    (function () {
+      const sections = Array.from(document.querySelectorAll(".pdf-list-section"));
+
+      function showSelectedSubject() {
+        const selectedId = window.location.hash.slice(1);
+        const selectedSection = selectedId
+          ? document.getElementById(selectedId)
+          : null;
+
+        sections.forEach(function (section) {
+          section.hidden = Boolean(selectedSection) && section !== selectedSection;
+        });
+
+        if (selectedSection) {
+          window.requestAnimationFrame(function () {
+            selectedSection.scrollIntoView({ block: "start" });
+          });
+        }
+      }
+
+      window.addEventListener("hashchange", showSelectedSubject);
+      showSelectedSubject();
+    })();
+  </script>
   <script src="site-header.js"></script>
 </body>
 
