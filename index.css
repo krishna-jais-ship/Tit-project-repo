@@ -131,6 +131,22 @@ body {
   transform-style: preserve-3d;
 }
 
+.hero-scene::before {
+  position: absolute;
+  z-index: 0;
+  top: -18%;
+  bottom: -18%;
+  left: -24%;
+  width: 68%;
+  border-radius: 0 100% 100% 0 / 0 50% 50% 0;
+  background: linear-gradient(115deg, rgba(251, 113, 133, 0.12), rgba(255, 255, 255, 0.42), rgba(251, 113, 133, 0.3));
+  content: "";
+  opacity: 0.4;
+  pointer-events: none;
+  transform: translateX(0) rotate(-8deg);
+  animation: hero-scene-sweep 8s ease-in-out infinite;
+}
+
 .hero-orbit {
   position: absolute;
   top: 50%;
@@ -187,7 +203,7 @@ body {
   translate: 0 0;
   transform-style: preserve-3d;
   will-change: translate;
-  animation: hero-card-float 6s ease-in-out infinite;
+  animation: hero-card-float 6s ease-in-out infinite, hero-card-transition 8s ease-in-out infinite;
 }
 
 .hero-core::before {
@@ -306,6 +322,26 @@ body {
 @keyframes hero-card-float {
   0%, 100% { translate: 0 0; }
   50% { translate: 0 -6px; }
+}
+
+@keyframes hero-card-transition {
+  0%, 12%, 88%, 100% {
+    transform: translate(-50%, -50%) rotateY(-20deg) rotateX(9deg) translateZ(30px);
+  }
+  42%, 58% {
+    transform: translate(calc(-50% + 24px), -50%) rotateY(8deg) rotateX(5deg) translateZ(34px);
+  }
+}
+
+@keyframes hero-scene-sweep {
+  0%, 100% {
+    opacity: 0.4;
+    transform: translateX(0) rotate(-8deg);
+  }
+  50% {
+    opacity: 0.9;
+    transform: translateX(88%) rotate(8deg);
+  }
 }
 
 .badge {
@@ -1205,6 +1241,7 @@ input, select, textarea {
   }
 
   .hero-core,
+  .hero-scene::before,
   .hero-orbit,
   .hero-float-card {
     animation: none !important;
