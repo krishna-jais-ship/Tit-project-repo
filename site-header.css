@@ -15,10 +15,8 @@
 }
 
 #services,
-#resourceGrid,
 #about,
-#contact,
-#study-paths {
+#contact {
   scroll-margin-top: 90px;
 }
 
