@@ -15,10 +15,8 @@
 }
 
 #services,
-#resourceGrid,
 #about,
-#contact,
-#study-paths {
+#contact {
   scroll-margin-top: 90px;
 }
 
@@ -300,6 +298,10 @@
     min-height: 38px;
     padding: 0 11px;
     font-size: 12px;
+  }
+
+  .site-search {
+    right: -4px;
   }
 }
 

@@ -6,4 +6,4 @@ Open `login.html` using VS Code Live Server or the deployed website. Enter a nam
 
 This is a convenience screen, not identity verification. Each browser/device has its own saved name, and users can enter any name or number.
 
-Never commit `.env` or paste Twilio credentials into source code.
+Never commit `.env` or paste Twilio credentials into source code or chat.

@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <title> NEX Vault  — Notes, PYQs & Study Hub </title>
-  <link rel="stylesheet" href="index.css?v=3d-hero">
+  <link rel="stylesheet" href="index.css?v=college-navigation-v2">
   <link rel="stylesheet" href="site-header.css">
 </head>
 <body>
@@ -22,9 +22,9 @@
         <a class="site-nav__link" href="index.html" aria-current="page">Home</a>
           
            <a class="site-nav__link" href="T-and-P.html">Training &amp; Placement (T&amp;P)</a>
-        <a class="site-nav__link" href="index.html#resourceGrid">Resources / Notes</a>
+        <a class="site-nav__link" href="index.html#services">College Courses</a>
       
-         <a class="site-nav__link site-nav__mobile-explore" href="index.html#study-paths">Explore Courses</a>
+         <a class="site-nav__link site-nav__mobile-explore" href="index.html#services">Explore Courses</a>
       </nav>
 
       <div class="site-header__actions">
@@ -33,7 +33,7 @@
           aria-label="Open search" aria-expanded="false" aria-controls="siteSearchPanel">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
         </button>
-        <a class="site-header__cta" href="index.html#study-paths">Explore Courses</a>
+        <a class="site-header__cta" href="index.html#services">Explore Courses</a>
         <button class="site-icon-button site-header__menu-toggle" type="button"
           aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryNavigation">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
@@ -63,7 +63,7 @@
         <p>
           Notes, Previous Year Questions (PYQs), syllabus pointers, and exam preparation resources hub, clean and easy to use.
         </p>
-        <a class="hero__link" href="#study-paths">Explore your study paths <span aria-hidden="true">&rarr;</span></a>
+        <a class="hero__link" href="#services">Explore college courses <span aria-hidden="true">&rarr;</span></a>
       </div>
       <div class="hero-scene" aria-hidden="true">
         <div class="hero-orbit"></div>
@@ -87,61 +87,35 @@
       </div>
     </header>
 
-    <!-- Search & Category Filter -->
     <section class="controls" id="services">
-      <input
-        type="text"
-        id="searchInput"
-        class="search-input"
-        placeholder="Search subject, semester, ya topic (e.g., Maths, C, PYQs)..."
-      />
-      <nav class="set-btns" aria-label="Browse sets">
-        <a class="set-btn active" href="index.html" aria-current="page">All Sets</a>
-        <a class="set-btn" href="Set-A.html">Set A</a>
-        <a class="set-btn" href="Set-B.html">Set B</a>
-        <a class="set-btn" href="T-and-P.html">Training &amp; Placement (T&amp;P)</a>
-      </nav>
-      <div class="filter-btns">
-        <button class="filter-btn active" data-type="ALL">All</button>
-        <button class="filter-btn" data-type="Notes">Notes</button>
-        <button class="filter-btn" data-type="PYQs">PYQs</button>
-        <button class="filter-btn" data-type="Syllabus">Syllabus</button>
-      </div>
+      <section class="course-hierarchy" aria-labelledby="collegeTitle">
+        <header class="course-hierarchy__header">
+          <span class="course-hierarchy__eyebrow">COLLEGE STUDY HUB</span>
+          <h2 class="course-hierarchy__college" id="collegeTitle">Technocrats Institute of Technology</h2>
+        </header>
+        <div class="course-hierarchy__content">
+          <details class="course-hierarchy__year" open>
+            <summary><span class="course-hierarchy__year-number">01</span><span>1st Year</span></summary>
+            <nav class="course-hierarchy__sets" aria-label="First year options">
+              <a class="course-hierarchy__set course-hierarchy__set--a" href="Set-A.html">
+                <span class="course-hierarchy__set-mark">A</span>
+                <span>Set A</span>
+                <span class="course-hierarchy__arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a class="course-hierarchy__set course-hierarchy__set--b" href="Set-B.html">
+                <span class="course-hierarchy__set-mark">B</span>
+                <span>Set B</span>
+                <span class="course-hierarchy__arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a class="course-hierarchy__tp" href="T-and-P.html">
+                Training &amp; Placement (T&amp;P) <span aria-hidden="true">&rarr;</span>
+              </a>
+            </nav>
+          </details>
+        </div>
+      </section>
     </section>
 
-    <!-- Resources Cards -->
-    <section class="grid" id="resourceGrid"></section>
-
-    <section class="study-paths" id="study-paths" aria-labelledby="studyPathsTitle">
-      <div class="study-paths__heading">
-        <span class="study-paths__eyebrow">FIND YOUR NEXT STEP</span>
-        <h2 id="studyPathsTitle">Explore your study paths</h2>
-        <p>Apne course subjects ya placement skills ek jagah se explore karein.</p>
-      </div>
-      <div class="study-paths__grid">
-        <a class="study-path-card study-path-card--a" href="Set-A.html">
-          <span class="study-path-card__tag">COURSE SET</span>
-          <span class="study-path-card__mark" aria-hidden="true">A</span>
-          <h3>Set A</h3>
-          <p>Set A ke Semester 1 subjects aur available study notes dekhein.</p>
-          <span class="study-path-card__link">Explore Set A <span aria-hidden="true">&rarr;</span></span>
-        </a>
-        <a class="study-path-card study-path-card--b" href="Set-B.html">
-          <span class="study-path-card__tag">COURSE SET</span>
-          <span class="study-path-card__mark" aria-hidden="true">B</span>
-          <h3>Set B</h3>
-          <p>Set B ke Semester 1 subjects aur available study notes dekhein.</p>
-          <span class="study-path-card__link">Explore Set B <span aria-hidden="true">&rarr;</span></span>
-        </a>
-        <a class="study-path-card study-path-card--tp" href="T-and-P.html">
-          <span class="study-path-card__tag">COMMON TO BOTH SETS</span>
-          <span class="study-path-card__mark" aria-hidden="true">T&amp;P</span>
-          <h3>Training &amp; Placement</h3>
-          <p>Set A aur Set B dono ke liye common T&amp;P subjects dekhein.</p>
-          <span class="study-path-card__link">Explore T&amp;P <span aria-hidden="true">&rarr;</span></span>
-        </a>
-      </div>
-    </section>
   </div>
 
  <footer class="site-footer">
@@ -154,8 +128,8 @@
 
         <section class="footer-section" id="contact">
           <h2>Contact Us</h2>
-          <p><a href="mailto:officialrohitsha@gmail.com">officialrohitsha@gmail.com </a></p>
-          <p><a href="tel:+917224886930">phone no</a></p>
+          <p><a href="mailto:officialrohitsha@gmail.com">soon coming </a></p>
+          <p><a href="tel:+917224886930">+91 123456789</a></p>
         </section>
 
         <section class="footer-section">
@@ -169,7 +143,7 @@
 
         <section class="footer-section">
           <h2>Developer Credit</h2>
-          <p>Designed &amp; Developed by Rohit & Krishna</p>
+          <p>Designed &amp; Developed by Rohit Sharma &amp; Krishna Jaiswal</p>
         </section>
       </div>
 
@@ -183,6 +157,7 @@
       <p class="copyright">&copy; 2026 NEX Vault . All Rights Reserved.</p>
     </div>
   </footer>
+
   <script src="TITVAULT.js"></script>
   <script src="site-header.js"></script>
   <script>
