@@ -1,14 +1,15 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/png" href="assets/favicon.png">
-  <title> NEX Vault  — Notes, PYQs & Study Hub </title>
+  <title> NEX Vault — Notes, PYQs & Study Hub </title>
   <link rel="stylesheet" href="index.css?v=college-navigation-v2">
   <link rel="stylesheet" href="site-header.css">
 </head>
+
 <body>
   <script src="auth-gate.js?v=2"></script>
 
@@ -20,30 +21,37 @@
 
       <nav class="site-nav" id="primaryNavigation" aria-label="Main navigation">
         <a class="site-nav__link" href="index.html" aria-current="page">Home</a>
-          
-           <a class="site-nav__link" href="T-and-P.html">Training &amp; Placement (T&amp;P)</a>
+
+        <a class="site-nav__link" href="T-and-P.html">Training &amp; Placement (T&amp;P)</a>
         <a class="site-nav__link" href="index.html#services">College Courses</a>
-      
-         <a class="site-nav__link site-nav__mobile-explore" href="index.html#services">Explore Courses</a>
+
+        <a class="site-nav__link site-nav__mobile-explore" href="index.html#services">Explore Courses</a>
       </nav>
 
       <div class="site-header__actions">
-        <a class="site-header__cta" id="authLink" href="login.html" style="background:#18181b;border-color:#18181b;">Login</a>
-        <button class="site-icon-button site-header__search-toggle" type="button"
-          aria-label="Open search" aria-expanded="false" aria-controls="siteSearchPanel">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+        <a class="site-header__cta" id="authLink" href="login.html"
+          style="background:#18181b;border-color:#18181b;">Login</a>
+        <button class="site-icon-button site-header__search-toggle" type="button" aria-label="Open search"
+          aria-expanded="false" aria-controls="siteSearchPanel">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.8"></circle>
+            <path d="m16 16 4.5 4.5"></path>
+          </svg>
         </button>
         <a class="site-header__cta" href="index.html#services">Explore Courses</a>
-        <button class="site-icon-button site-header__menu-toggle" type="button"
-          aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryNavigation">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        <button class="site-icon-button site-header__menu-toggle" type="button" aria-label="Open navigation menu"
+          aria-expanded="false" aria-controls="primaryNavigation">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
         </button>
       </div>
 
       <form class="site-search" id="siteSearchPanel" role="search" hidden>
         <label class="site-header__visually-hidden" for="siteSearchInput">Search notes and resources</label>
         <div class="site-search__row">
-          <input class="site-search__input" id="siteSearchInput" type="search" placeholder="Search notes and resources..." required>
+          <input class="site-search__input" id="siteSearchInput" type="search"
+            placeholder="Search notes and resources..." required>
           <button class="site-search__submit" type="submit">Search</button>
         </div>
       </form>
@@ -53,7 +61,7 @@
   <div class="container">
     <header class="hero">
       <div class="hero__copy">
-        <span class="badge">NEX Vault  Student Study Hub</span>
+        <span class="badge">NEX Vault Student Study Hub</span>
         <section class="welcome-card" id="userWelcome" aria-live="polite" hidden>
           <span class="welcome-card__eyebrow">YOUR STUDY SPACE</span>
           <h2>Namaste, <span id="userWelcomeName"></span>!</h2>
@@ -61,7 +69,8 @@
         </section>
         <h1>NEX Vault </h1>
         <p>
-          Notes, Previous Year Questions (PYQs), syllabus pointers, and exam preparation resources hub, clean and easy to use.
+          Notes, Previous Year Questions (PYQs), syllabus pointers, and exam preparation resources hub, clean and easy
+          to use.
         </p>
         <a class="hero__link" href="#services">Explore college courses <span aria-hidden="true">&rarr;</span></a>
       </div>
@@ -118,28 +127,83 @@
 
   </div>
 
- <footer class="site-footer">
+  <footer class="site-footer">
     <div class="footer-content">
       <div class="footer-grid">
         <section class="footer-section" id="about">
           <h2>About Us</h2>
-          <p>NEX Vault  is a student-built hub for notes, PYQs, syllabus pointers, and study resources and hub.</p>
+          <p>NEX Vault is a student-built hub for notes, PYQs, syllabus pointers, and study resources and hub.</p>
         </section>
 
         <section class="footer-section" id="contact">
           <h2>Contact Us</h2>
-          <p><a href="mailto:krishnajais202@gmail.com">krishnajais202@gmail.com </a></p>
-          <p><a href="mailto:officialrohitsha@gmail.com">officialrohitsha@gmail.com </a></p>
+          <ul class="contact-links">
+            <li>
+              <a href="mailto:krishnajais202@gmail.com" aria-label="Email Krishna Jaiswal">
+                <svg class="contact-links__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                  aria-hidden="true">
+                  <path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z" />
+                </svg>
+                <span>krishnajais202@gmail.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:officialrohitsha@gmail.com" aria-label="Email Rohit Sharma">
+                <svg class="contact-links__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                  aria-hidden="true">
+                  <path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z" />
+                </svg>
+                <span>officialrohitsha@gmail.com</span>
+              </a>
+            </li>
+          </ul>
         </section>
 
         <section class="footer-section">
           <h2>Social Links</h2>
           <ul class="social-links">
-           
-            <li><span> <a href="https://www.linkedin.com/in/krishna-jaiswal-67b4b6421/">linkdin — Krishna Jaiswal </a> </span></li>
-             <li><span> <a href="https://www.linkedin.com/in/rohit-s-542146237/">linkdin — Rohit sharma </a> </span></li>
-            <li><span> <a href="https://github.com/ethicalrohitsha">GitHub —  ethicalrohitsha</a></span></li>
-            <li><span> <a href="https://github.com/krishna-jais-ship">GitHub —  krishna-jais-ship</a></span></li>
+            <li>
+              <a href="https://www.linkedin.com/in/krishna-jaiswal-67b4b6421/" target="_blank" rel="noopener noreferrer"
+                aria-label="Krishna Jaiswal on LinkedIn">
+                <svg class="social-links__icon social-links__linkedin" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                  aria-hidden="true">
+                  <path
+                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+                <span>LinkedIn — Krishna Jaiswal</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/rohit-s-542146237/" target="_blank" rel="noopener noreferrer"
+                aria-label="Rohit Sharma on LinkedIn">
+                <svg class="social-links__icon social-links__linkedin" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                  aria-hidden="true">
+                  <path
+                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+                <span>LinkedIn — Rohit Sharma</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/ethicalrohitsha" target="_blank" rel="noopener noreferrer"
+                aria-label="Rohit Sharma on GitHub">
+                <svg class="social-links__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true">
+                  <path
+                    d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
+                </svg>
+                <span>GitHub — ethicalrohitsha</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/krishna-jais-ship" target="_blank" rel="noopener noreferrer"
+                aria-label="Krishna Jaiswal on GitHub">
+                <svg class="social-links__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true">
+                  <path
+                    d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
+                </svg>
+                <span>GitHub — krishna-jais-ship</span>
+              </a>
+            </li>
           </ul>
         </section>
 
@@ -178,4 +242,5 @@
     }
   </script>
 </body>
+
 </html>

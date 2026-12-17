@@ -948,8 +948,52 @@ input, select, textarea {
   text-decoration: underline;
 }
 
+.contact-links {
+  list-style: none;
+}
+
+.contact-links li + li {
+  margin-top: 6px;
+}
+
+.contact-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contact-links__icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  fill: currentColor;
+}
+
 .social-links {
   list-style: none;
+}
+
+.social-links li + li {
+  margin-top: 6px;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.social-links__icon {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  fill: currentColor;
+}
+
+.social-links__linkedin {
+  fill: #0A66C2;
+  background: #ffffff;
+  border-radius: 3px;
 }
 
 .footer-policies {
