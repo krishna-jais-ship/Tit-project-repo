@@ -10,24 +10,42 @@ function showMessage(text, isSuccess = false) {
 
 guestLoginForm.addEventListener("submit", async (event) => {
   event.preventDefault();
+
   const button = guestLoginForm.querySelector("button");
   button.disabled = true;
-  const name = nameInput.value
-    .trim()
+
+  const name = nameInput.value.trim()
     .replace(/\s+/g, " ")
     .split(" ")
-    .map((part) => part.charAt(0).toUpperCase() + part.slice(1).toLowerCase())
+    .map(part =>
+      part.charAt(0).toUpperCase() + part.slice(1).toLowerCase()
+    )
     .join(" ");
+
   const phone = `+91${phoneInput.value.replace(/\D/g, "")}`;
+  const consent = document.getElementById("consent").checked;
+
   try {
-    localStorage.setItem("titVaultUser", JSON.stringify({ name, phone }));
-  } catch {
-    showMessage("Browser storage unavailable. Please enable local storage and try again.");
+    const response = await fetch("/api/register", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({ name, phone, consent })
+    });
+
+    if (!response.ok) {
+      throw new Error("Registration failed");
+    }
+
+    showMessage(`Welcome, ${name}!`, true);
+
+    setTimeout(() => {
+      window.location.href = "index.html";
+    }, 500);
+
+  } catch (error) {
+    showMessage("Data save nahi hua. Dobara try karo.");
     button.disabled = false;
-    return;
   }
-  showMessage(`Welcome, ${name}!`, true);
-  setTimeout(() => {
-    window.location.href = "index.html";
-  }, 500);
 });

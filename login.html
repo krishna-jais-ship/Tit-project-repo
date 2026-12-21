@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
   <title>Login | NEX Vault </title>
   <link rel="stylesheet" href="login.css">
 </head>
+
 <body>
   <main class="auth-page">
     <section class="auth-card" aria-labelledby="authTitle">
@@ -20,16 +22,22 @@
       <form id="guestLoginForm" class="auth-step">
         <div class="field">
           <label for="name">Your name</label>
-          <input id="name" name="name" type="text" autocomplete="name" minlength="2" maxlength="60" placeholder="Enter your name" required>
+          <input id="name" name="name" type="text" autocomplete="name" minlength="2" maxlength="60"
+            placeholder="Enter your name" required>
         </div>
         <div class="field">
           <label for="phone">Mobile number</label>
           <div class="phone-row">
             <span class="phone-code">+91</span>
-            <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" pattern="[0-9]{10}" maxlength="10" placeholder="Enter your phone" required>
+            <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national"
+              pattern="[0-9]{10}" maxlength="10" placeholder="Enter your phone" required>
           </div>
+          <label >
+            <input type="checkbox" id="consent" required>
+            I agree to save my name and phone number for NEX Vault registration.
+          </label>
         </div>
-        <button class="auth-button" type="submit">Continue to  NEX Vault </button>
+        <button class="auth-button" type="submit">Continue to NEX Vault </button>
       </form>
 
       <div id="authMessage" class="auth-message" role="status" aria-live="polite"></div>
@@ -38,4 +46,5 @@
 
   <script src="login.js?v=2"></script>
 </body>
+
 </html>
