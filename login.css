@@ -51,7 +51,29 @@ body {
   transform: translateX(-14%) rotate(-8deg);
   animation: auth-panel-sweep 8s ease-in-out infinite;
 }
+#termscondi {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.35;
+  cursor: pointer;
+  color:black;
+}
 
+#consent {
+  width: 17px;
+  min-height: 17px;
+  margin: 0;
+  padding: 0;
+  flex: 0 0 17px;
+  border: 0;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
 .auth-card > * {
   position: relative;
   z-index: 1;
