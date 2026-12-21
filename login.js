@@ -50,7 +50,7 @@ setTimeout(() => {
 }, 500);
 
   } catch (error) {
-    showMessage("Data save nahi hua. Dobara try karo.");
+    showMessage("Database is currently in maintanance.");
     button.disabled = false;
   }
 });
