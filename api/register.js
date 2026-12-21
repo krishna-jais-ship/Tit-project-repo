@@ -32,9 +32,10 @@ export default async function handler(req, res) {
       }
     );
 
-    if (!response.ok) {
-      return res.status(500).json({ error: "Data save failed" });
-    }
+   if (!response.ok) {
+  console.error("Supabase insert failed:", response.status);
+  return res.status(500).json({ error: "Data save failed" });
+}
 
     return res.status(200).json({ success: true });
   } catch {
