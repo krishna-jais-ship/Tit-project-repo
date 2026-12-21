@@ -38,11 +38,16 @@ guestLoginForm.addEventListener("submit", async (event) => {
       throw new Error("Registration failed");
     }
 
-    showMessage(`Welcome, ${name}!`, true);
+    localStorage.setItem("titVaultUser", JSON.stringify({
+  name: name,
+  phone: phone
+}));
 
-    setTimeout(() => {
-      window.location.href = "index.html";
-    }, 500);
+showMessage(`Welcome, ${name}!`, true);
+
+setTimeout(() => {
+  window.location.href = "index.html";
+}, 500);
 
   } catch (error) {
     showMessage("Data save nahi hua. Dobara try karo.");
